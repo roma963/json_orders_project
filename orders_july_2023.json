@@ -1,0 +1,32 @@
+{
+  "order_001": {
+    "date": "2023-07-01",
+    "user_id": 1001,
+    "quantity": 3,
+    "price": 2400
+  },
+  "order_002": {
+    "date": "2023-07-01",
+    "user_id": 1002,
+    "quantity": 1,
+    "price": 5700
+  },
+  "order_003": {
+    "date": "2023-07-02",
+    "user_id": 1001,
+    "quantity": 2,
+    "price": 4100
+  },
+  "order_004": {
+    "date": "2023-07-03",
+    "user_id": 1003,
+    "quantity": 5,
+    "price": 6200
+  },
+  "order_005": {
+    "date": "2023-07-03",
+    "user_id": 1002,
+    "quantity": 7,
+    "price": 8600
+  }
+}
