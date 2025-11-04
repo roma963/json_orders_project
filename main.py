@@ -35,19 +35,3 @@ with open('orders_july_2023.json', 'r', encoding='utf-8') as file:
     total_quantity = sum(order['quantity'] for order in orders.values())
     avg_item_price = total_price / total_quantity
     print(f'7️⃣ Средняя стоимость товаров: {avg_item_price:.2f}')
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
